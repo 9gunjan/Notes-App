@@ -1,0 +1,15 @@
+.main-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.addnote-btn{
+  cursor: pointer;
+}
+.note-card{
+  border: dashed;
+  margin: 20px;
+  padding: 10px;
+}
